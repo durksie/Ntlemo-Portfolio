@@ -77,7 +77,7 @@ const Hero: React.FC = () => {
                 <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
               </a>
               <a 
-                href="https://capeitinitiative-my.sharepoint.com/:w:/g/personal/durksie_ntlemo_capaciti_org_za/IQDim8XJzjLTQrBOYEx_nd31AcgFbnDpuHl-bG27dCrDKsw?e=HuCBo0"
+                href="https://capeitinitiative-my.sharepoint.com/:b:/g/personal/durksie_ntlemo_capaciti_org_za/IQCVJLsCN7RtTp-90clzxFeTAUR0_TSag_4gfhGlU4LlMWA?e=caBEou"
                 target="_blank"
                 rel="noreferrer"
                 className="w-full sm:w-auto px-8 py-4 bg-white text-slate-700 border border-slate-200 rounded-xl font-semibold hover:bg-slate-50 hover:border-slate-300 hover:-translate-y-1 transition-all flex items-center justify-center gap-2 shadow-sm"
